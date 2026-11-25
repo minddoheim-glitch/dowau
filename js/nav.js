@@ -6,7 +6,11 @@ function nav(pageId) {
   if (page) page.style.display = 'block';
 
   const link = document.querySelector(`.nav-a[data-page="${pageId}"]`);
-  if (link) link.classList.add('active');
+  if (link) {
+    link.classList.add('active');
+    const contents = link.closest('details');
+    if (contents) contents.open = true;
+  }
 
   const main = document.getElementById('main');
   if (main) main.scrollTop = 0;
