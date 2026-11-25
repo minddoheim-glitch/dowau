@@ -77,7 +77,11 @@ html, body {
 }
 
 .sidebar-logo-box {
-  display: inline-block;
+  display: inline-flex;
+  flex-direction: column;
+  max-width: 100%;
+  box-sizing: border-box;
+  line-height: 1.35;
   border: 2px solid #fff;
   padding: 5px 14px;
   font-size: 20px;
