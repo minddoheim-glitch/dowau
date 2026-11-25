@@ -205,7 +205,8 @@
         <a class="nav-a" data-page="story" onclick="nav('story')">코치 스토리</a>
       </div>
       <div class="nav-group">
-        <div class="nav-category">프로그램</div>
+        <div class="nav-category">강의 · 코칭</div>
+        <a class="nav-a" href="#catalog" data-page="catalog" onclick="nav('catalog'); return false">강의</a>
         <a class="nav-a" data-page="program" onclick="nav('program')">유튜브 비즈니스 캔버스</a>
       </div>
       <div class="nav-group">
@@ -1118,6 +1119,15 @@
 
     </section>
 
+
+    <section id="catalog" class="page course-page">
+      <div class="course-content"><h1>프로그램</h1>
+        <div class="course-tabs" aria-label="프로그램 분류"><button type="button" data-course-tab="all" aria-pressed="true">전체</button><button type="button" data-course-tab="VOD" aria-pressed="false">VOD</button></div>
+        <div class="course-toolbar"><label class="course-type"><span class="course-sr">상품 유형</span><select id="course-type" aria-label="상품 유형"><option value="all">상품 유형</option><option value="VOD">강의</option><option value="코칭">코칭</option><option value="전자책">전자책</option></select></label><div class="course-search-controls"><label><span class="course-sr">검색 범위</span><select id="course-scope" aria-label="검색 범위"><option value="all">전체</option><option value="title">강의명</option><option value="coach">강사</option></select></label><label class="course-search"><span aria-hidden="true" class="course-search-icon"></span><span class="course-sr">프로그램 검색</span><input id="course-query" type="search" placeholder="검색어 입력" aria-label="프로그램 검색"></label></div></div>
+        <p class="course-sr" id="course-count" aria-live="polite"></p>
+        <div class="course-grid"><article class="course-item" data-course="start" data-kind="VOD"><div class="course-thumbnail"><a href="https://www.youtube.com/watch?v=rC7gJQsT93w" target="_blank" rel="noopener" aria-label="대표님이 유튜브 시작을 못하는 5가지 심리 유튜브에서 보기"><img src="https://img.youtube.com/vi/rC7gJQsT93w/hqdefault.jpg" alt="대표님이 유튜브 시작을 못하는 5가지 심리" loading="lazy"></a><button type="button" class="course-save" data-save="start" aria-label="대표님이 유튜브 시작을 못하는 5가지 심리 찜하기" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="course-byline"><span class="course-kind">강의</span><span>도와쌤</span></div><a class="course-title" href="https://www.youtube.com/watch?v=rC7gJQsT93w" target="_blank" rel="noopener">대표님이 유튜브 시작을 못하는 5가지 심리</a><p class="course-price">무료</p></article><article class="course-item" data-course="sales" data-kind="VOD"><div class="course-thumbnail"><a href="https://www.youtube.com/watch?v=N77hbM_iv5c" target="_blank" rel="noopener" aria-label="조회수는 잘 나오는데 매출이 떨어지는 이유 유튜브에서 보기"><img src="https://img.youtube.com/vi/N77hbM_iv5c/hqdefault.jpg" alt="조회수는 잘 나오는데 매출이 떨어지는 이유" loading="lazy"></a><button type="button" class="course-save" data-save="sales" aria-label="조회수는 잘 나오는데 매출이 떨어지는 이유 찜하기" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="course-byline"><span class="course-kind">강의</span><span>도와쌤</span></div><a class="course-title" href="https://www.youtube.com/watch?v=N77hbM_iv5c" target="_blank" rel="noopener">조회수는 잘 나오는데 매출이 떨어지는 이유</a><p class="course-price">무료</p></article><article class="course-item" data-course="canvas" data-kind="코칭"><div class="course-thumbnail"><a href="#program" aria-label="유튜브 비즈니스 캔버스 자세히 보기"><img src="image/program-hero-poster.jpg" alt="유튜브 비즈니스 캔버스" loading="lazy"></a><button type="button" class="course-save" data-save="canvas" aria-label="유튜브 비즈니스 캔버스 찜하기" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="course-byline"><span class="course-kind">코칭</span><span>도와쌤</span></div><a class="course-title" href="#program">유튜브 비즈니스 캔버스</a><p class="course-price">비용 상담 안내</p></article><article class="course-item" data-course="ebook" data-kind="전자책"><div class="course-thumbnail"><a href="#ebook" aria-label="이제 바로 시작하는 유튜브 가이드 자세히 보기"><img src="image/resource.png" alt="이제 바로 시작하는 유튜브 가이드" loading="lazy"></a><button type="button" class="course-save" data-save="ebook" aria-label="이제 바로 시작하는 유튜브 가이드 찜하기" aria-pressed="false"><span aria-hidden="true">♡</span></button></div><div class="course-byline"><span class="course-kind">전자책</span><span>도와쌤</span></div><a class="course-title" href="#ebook">이제 바로 시작하는 유튜브 가이드</a><p class="course-price">무료</p></article></div><p id="course-empty" hidden>검색 결과가 없습니다. 상품 유형이나 검색어를 바꿔보세요.</p>
+      </div>
+    </section>
     <!-- ════════════════ BLOG ════════════════ -->
     <section id="blog" class="page">
 
@@ -1423,6 +1433,7 @@
 </div>
 
 <script src="js/nav.js"></script>
+<script src="js/structure.js"></script>
 <script>
   function initAutoScroll(track, speed) {
     track.innerHTML += track.innerHTML;
