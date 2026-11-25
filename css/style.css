@@ -4761,3 +4761,18 @@ nav { flex: 1; }
 @media(max-width:1000px) { .course-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .course-search { width: 210px; } }
 @media(max-width:768px) { .course-content { padding: 32px 20px 64px; } .course-content h1 { margin-bottom: 32px; font-size: 26px; } .course-tabs { margin-bottom: 20px; } .course-toolbar { flex-wrap: wrap; gap: 12px; } .course-search-controls { width: 100%; } .course-search { flex: 1; width: auto; min-width: 0; } .course-grid { gap: 28px 14px; } .course-title { font-size: 14px; } .course-price { font-size: 17px; } .course-thumbnail { border-radius: 9px; } .course-byline { font-size: 11px; gap: 5px; } .course-save { top: 6px; right: 6px; width: 28px; height: 28px; font-size: 24px; } }
 @media(max-width:359px) { .course-grid { grid-template-columns: 1fr; } }
+
+/* Coaching video board shell; content awaits upload. */
+.coaching-board-controls { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:24px; color:#a7ad9d; font-size:14px; }
+.coaching-status { color:var(--brand-yellow); border:1px solid #41482f; padding:6px 12px; border-radius:4px; white-space:nowrap; }
+.coaching-order { color:var(--brand-yellow); font-size:14px; white-space:nowrap; }
+#coaching-videos .course-toolbar { margin-bottom:32px; }
+#coaching-videos .course-search { width:320px; }
+#coaching-videos select:disabled, #coaching-videos input:disabled { cursor:default; opacity:.65; }
+.coaching-placeholder { overflow:hidden; background:#171a14; border:1px solid #30372a; border-radius:12px; }
+.coaching-video-slot { aspect-ratio:16/9; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; background:#20281c; color:#9caa8e; font-size:13px; }
+.coaching-video-slot > span:first-child { font-size:42px; color:var(--brand-yellow); line-height:1; }
+.coaching-card-copy { padding:20px; }
+.coaching-card-copy h2 { font-size:17px; color:#efeee7; line-height:1.5; margin-bottom:20px; }
+.coaching-card-copy p { font-size:12px; color:#939c86; }
+@media(max-width:768px) { #coaching-videos .course-search { width:auto; } .coaching-card-copy { padding:16px; } .coaching-card-copy h2 { font-size:14px; } }
