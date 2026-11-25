@@ -4888,3 +4888,10 @@ nav { flex: 1; }
 @media(max-width:1100px) { .home-offer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:768px) { .home-offer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 14px; } .home-offer-thumb { aspect-ratio:.78/1; padding:22px 10px; gap:15px; } .home-offer-thumb > strong { font-size:30px; } .home-offer-kicker { font-size:11px; } .home-offer-action { padding:6px 12px; font-size:11px; } .home-offer-meta h3 { font-size:16px; } .home-offer-meta > strong { font-size:13px; } .home-student-video .home-belt-thumb { height:158px; } }
 @media(max-width:359px) { .home-offer-grid { grid-template-columns:1fr; } .home-offer-thumb { aspect-ratio:1.15/1; } .home-offer-thumb > strong { font-size:44px; } }
+
+.home-fixed-interviews { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; margin-top:36px; }
+.home-fixed-interviews .home-belt-card { width:auto; }
+.home-fixed-interviews .home-belt-thumb { height:auto; aspect-ratio:16/9; }
+.home-fixed-interviews .home-belt-copy h3 { min-height:0; font-size:22px; }
+#home-youtube .home-belt-copy h3 { min-height:93px; }
+@media(max-width:768px) { .home-fixed-interviews { grid-template-columns:1fr; gap:24px; } .home-fixed-interviews .home-belt-copy h3 { font-size:20px; } }
