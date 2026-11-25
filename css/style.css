@@ -4861,3 +4861,30 @@ nav { flex: 1; }
 @keyframes home-review-belt { from { transform:translateX(0); } to { transform:translateX(-50%); } }
 @media(max-width:768px) { .home-belt-card { width:280px; } .home-belt-group { gap:14px; padding-right:14px; } .home-belt-thumb { height:165px; } .home-belt-copy { padding:20px; } .home-belt-copy strong { font-size:25px; } .home-belt-copy h3 { font-size:16px; } .home-belt-controls { gap:16px; } }
 @media(prefers-reduced-motion:reduce) { .home-belt-track { animation:none; } .home-belt-window { overflow-x:auto; } }
+
+/* Student videos, five offers, written proof, then coach's YouTube. */
+.home-belt-controls button { border:1px solid #444935; border-radius:4px; background:#181d13; color:#c7ceb9; padding:9px 13px; cursor:pointer; font:inherit; font-size:12px; }
+.home-student-video .home-belt-thumb { height:192px; background:#151515; }
+.home-student-video .home-belt-thumb img { object-fit:cover; object-position:center; }
+.home-student-video .home-belt-copy { padding:20px; }
+.home-student-video .home-belt-copy h3 { font-size:20px; line-height:1.45; min-height:58px; margin:0 0 12px; }
+.home-student-video .home-belt-copy p { font-size:13px; color:#aaa99f; margin-bottom:20px; }
+.home-offer-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:40px 24px; margin-top:36px; }
+.home-offer-card { display:block; text-decoration:none; min-width:0; }
+.home-offer-thumb { aspect-ratio:1.15/1; position:relative; overflow:hidden; border-radius:12px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:18px; text-align:center; padding:30px 18px; background:#132015; isolation:isolate; }
+.home-offer-thumb::before { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.58),rgba(0,0,0,.85)),var(--offer-image) center/cover; z-index:-1; transition:transform .25s; }
+.home-offer-card:hover .home-offer-thumb::before { transform:scale(1.04); }
+.home-offer-kicker { color:#efeee7; font-size:13px; line-height:1.5; font-weight:600; }
+.home-offer-thumb > strong { color:var(--brand-yellow); font-size:clamp(32px,3.5vw,56px); line-height:1.05; letter-spacing:-.06em; font-weight:900; }
+.home-offer-free .home-offer-thumb > strong { color:#a9f35e; }
+.home-offer-one-day .home-offer-thumb > strong { color:#63d1ee; }
+.home-offer-giver .home-offer-thumb > strong { color:#f7d75b; }
+.home-offer-action { border:1px solid #c1c7b6; border-radius:30px; padding:7px 18px; color:#fff; font-size:13px; }
+.home-offer-meta { padding-top:16px; }
+.home-offer-meta > span { color:#919b83; font-size:12px; }
+.home-offer-meta h3 { font-size:19px; color:#efeee7; margin:8px 0; }
+.home-offer-meta > strong { color:var(--brand-yellow); font-size:16px; }
+.home-offer-card:focus-visible, .home-belt-controls button:focus-visible { outline:2px solid var(--brand-yellow); outline-offset:4px; }
+@media(max-width:1100px) { .home-offer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:768px) { .home-offer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 14px; } .home-offer-thumb { aspect-ratio:.78/1; padding:22px 10px; gap:15px; } .home-offer-thumb > strong { font-size:30px; } .home-offer-kicker { font-size:11px; } .home-offer-action { padding:6px 12px; font-size:11px; } .home-offer-meta h3 { font-size:16px; } .home-offer-meta > strong { font-size:13px; } .home-student-video .home-belt-thumb { height:158px; } }
+@media(max-width:359px) { .home-offer-grid { grid-template-columns:1fr; } .home-offer-thumb { aspect-ratio:1.15/1; } .home-offer-thumb > strong { font-size:44px; } }

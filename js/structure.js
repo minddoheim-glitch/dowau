@@ -44,23 +44,23 @@ document.addEventListener('DOMContentLoaded', () => {
   filter();
 });
 
-// Seamless home review belt; duplicates are visual-only and cannot receive focus.
+// Seamless belts; visual duplicates stay out of keyboard and screen-reader order.
 document.addEventListener('DOMContentLoaded', () => {
-  const belt = document.querySelector('.home-belt-window');
-  if (!belt) return;
-  const group = belt.querySelector('.home-belt-group');
-  const copy = group.cloneNode(true);
-  copy.setAttribute('aria-hidden', 'true');
-  copy.querySelectorAll('a').forEach(link => link.setAttribute('tabindex', '-1'));
-  belt.querySelector('.home-belt-track').appendChild(copy);
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => belt.classList.toggle('is-visible', entry.isIntersecting));
-  }, { threshold: 0.1 });
-  observer.observe(belt);
-  const control = document.getElementById('home-belt-toggle');
-  control.addEventListener('click', () => {
-    const paused = belt.classList.toggle('is-paused');
-    control.setAttribute('aria-pressed', String(paused));
-    control.textContent = paused ? '다시 재생' : '이동 멈추기';
+  document.querySelectorAll('.home-belt-window').forEach(belt => {
+    const group = belt.querySelector('.home-belt-group');
+    const copy = group.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('a').forEach(link => link.setAttribute('tabindex', '-1'));
+    belt.querySelector('.home-belt-track').appendChild(copy);
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => belt.classList.toggle('is-visible', entry.isIntersecting));
+    }, { threshold: 0.1 });
+    observer.observe(belt);
+    const control = belt.closest('section').querySelector('.home-belt-controls button');
+    control.addEventListener('click', () => {
+      const paused = belt.classList.toggle('is-paused');
+      control.setAttribute('aria-pressed', String(paused));
+      control.textContent = paused ? '다시 재생' : '이동 멈추기';
+    });
   });
 });
