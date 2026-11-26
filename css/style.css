@@ -4958,3 +4958,60 @@ nav { flex: 1; }
 @media(max-width:359px) { .home-offer-thumb { aspect-ratio:16/10; } .home-offer-thumb > strong { font-size:38px; } }
 .home-mentor-proof-grid figure > div > a { display:block; width:100%; height:100%; }
 @media(min-width:769px) { #home .home-hero { height:min(740px,78vh); min-height:620px; } }
+
+/* Free-class hero and own-site enrollment shell. */
+#home .home-free-hero { left:24px; right:24px; max-width:none; text-align:center; }
+#home .home-free-hero .home-hero-hl { font-size:clamp(28px,3vw,42px); color:#fff; line-height:1.3; letter-spacing:-.035em; font-weight:700; }
+#home .home-free-hero .home-hero-sub2 { max-width:none; margin:24px 0 0; color:#fff; font-size:16px; font-weight:500; }
+#home .home-free-hero .home-refresh-actions { justify-content:center; margin-top:32px; }
+.home-free-hero-button { display:inline-flex; align-items:center; justify-content:center; padding:14px 30px; border-radius:999px; background:var(--brand-green); color:#fff; font-size:16px; font-weight:700; text-decoration:none; }
+.home-free-hero-button:hover { background:var(--brand-green-deep); }
+.free-class-page { color:#efeee7; padding:32px clamp(24px,4vw,64px) 80px; }
+.free-class-topbar { color:#9ba591; font-size:13px; margin-bottom:28px; }
+.free-class-topbar a { color:#d3dcc9; text-decoration:none; }
+.free-class-layout { display:grid; grid-template-columns:minmax(0,1fr) 300px; align-items:start; gap:36px; max-width:1240px; margin:auto; }
+.free-class-main { min-width:0; }
+.free-class-cover { aspect-ratio:16/9; padding:32px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:20px; border-radius:12px; background:linear-gradient(135deg,#11351f,#0b1710); border:1px solid #345637; }
+.free-class-cover-label { color:#b5c9a8; font-size:14px; }
+.free-class-cover > strong { font-size:clamp(28px,3.4vw,48px); font-weight:800; line-height:1.25; letter-spacing:-.045em; color:var(--brand-yellow); }
+.free-class-coming { border:1px solid #46683c; border-radius:30px; padding:7px 14px; color:#dce6d3; font-size:13px; }
+.free-class-coach { font-size:13px; color:#a1ae96; margin:28px 0 12px; }
+.free-class-main > h1 { font-size:28px; line-height:1.45; letter-spacing:-.035em; color:#efeee7; }
+.free-class-tabs { display:flex; gap:12px; border-bottom:1px solid #35412c; margin-top:28px; }
+.free-class-tabs button { border:0; border-bottom:2px solid transparent; background:transparent; color:#a9b49e; padding:16px 18px; font:inherit; cursor:pointer; }
+.free-class-tabs button[aria-selected="true"] { color:var(--brand-yellow); border-bottom-color:var(--brand-yellow); font-weight:700; }
+.free-class-main [role="tabpanel"] { padding:32px 0; }
+.free-class-main [role="tabpanel"][hidden] { display:none; }
+.free-class-main h2 { font-size:23px; color:#efeee7; margin-bottom:20px; }
+.free-class-main [role="tabpanel"] p { font-size:15px; color:#b5bfaa; line-height:1.9; margin:12px 0; }
+.free-class-notice { background:#172217; border:1px solid #354c2c; border-radius:5px; color:#c6d4b8; padding:20px; margin-top:24px; font-size:14px; }
+.free-class-enroll { padding:28px 24px; border:1px solid #36462f; background:#171e14; border-radius:10px; position:sticky; top:24px; }
+.free-class-price { color:var(--brand-yellow); font-size:30px; font-weight:800; margin-bottom:24px; }
+.free-class-enroll dl > div { display:flex; justify-content:space-between; gap:16px; margin:14px 0; font-size:13px; }
+.free-class-enroll dt { color:#9aa78e; flex-shrink:0; }
+.free-class-enroll dd { color:#e2ead8; margin:0; text-align:right; }
+.free-class-primary { border:0; border-radius:6px; padding:15px 20px; background:var(--brand-green); color:#fff; width:100%; font:inherit; font-size:16px; font-weight:700; cursor:pointer; margin-top:20px; }
+.free-class-enroll-note { font-size:12px; color:#a6b399; line-height:1.8; margin:18px 0; }
+.free-class-steps { list-style:none; border-top:1px solid #35412d; padding:16px 0 0; font-size:12px; color:#c2cdb6; line-height:2.3; }
+.free-class-lesson { display:flex; gap:18px; align-items:center; padding:22px; border:1px solid #35412d; border-radius:6px; }
+.free-class-lesson > span:first-child { font-size:30px; color:#98ad87; }
+.free-class-status { margin-left:auto; font-size:12px; color:#bdcaa9; white-space:nowrap; }
+.free-class-profile { display:grid; grid-template-columns:150px 1fr; gap:24px; align-items:start; }
+.free-class-profile img { width:100%; border-radius:6px; }
+.free-class-profile a { color:var(--brand-yellow); font-size:14px; }
+.free-class-login-dialog { margin:auto; width:min(440px,calc(100% - 32px)); border:1px solid #3f5435; border-radius:14px; padding:36px 28px; background:#151b12; color:#efeee7; }
+.free-class-login-dialog::backdrop { background:rgba(0,0,0,.7); }
+.free-login-close { position:absolute; right:14px; top:10px; padding:4px 8px; background:transparent; border:0; color:#c1c9b7; font-size:24px; cursor:pointer; }
+.free-login-brand { color:var(--brand-yellow); font-size:13px; }
+.free-class-login-dialog h2 { font-size:24px; line-height:1.5; margin:16px 0; }
+.free-class-login-dialog > p { color:#aebaa2; font-size:14px; line-height:1.8; }
+.free-login-actions { display:grid; gap:12px; margin:28px 0 18px; }
+.free-login-actions button { font:inherit; font-size:15px; font-weight:700; padding:15px; border:0; border-radius:6px; cursor:pointer; }
+.free-login-kakao { background:#fee500; color:#191600; }
+.free-login-google { background:#fff; color:#222; }
+.free-class-login-dialog .free-login-status { color:var(--brand-yellow); margin:12px 0; }
+.free-class-login-dialog .free-login-help { font-size:12px; }
+.free-class-page button:focus-visible, .free-class-login-dialog button:focus-visible { outline:2px solid var(--brand-yellow); outline-offset:4px; }
+@media(max-width:1000px) { .free-class-layout { grid-template-columns:minmax(0,1fr) 260px; gap:24px; } }
+@media(max-width:768px) { #home .home-free-hero .home-hero-hl { font-size:29px; } #home .home-free-hero .home-hero-sub2 { font-size:14px; } .free-class-layout { grid-template-columns:1fr; } .free-class-enroll { position:static; grid-row:2; } .free-class-cover { padding:24px; gap:14px; } .free-class-main > h1 { font-size:23px; } .free-class-tabs { gap:0; } .free-class-tabs button { padding:14px; font-size:14px; } .free-class-profile { grid-template-columns:100px 1fr; gap:16px; } }
+@media(max-width:359px) { #home .home-free-hero .home-hero-hl { font-size:25px; } }
