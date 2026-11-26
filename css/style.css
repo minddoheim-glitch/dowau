@@ -5111,3 +5111,20 @@ nav { flex: 1; }
  .home-landing-compare-coaching ul { padding:20px 18px; }
  .home-landing-compare-coaching li { font-size:15px; }
 }
+
+/* Community introduction followed immediately by student reviews. */
+.home-community-intro { text-align:center; }
+.home-community-eyebrow { color:var(--brand-yellow); font-size:17px; line-height:1.9; font-weight:500; margin-bottom:22px; word-break:keep-all; }
+.home-community-intro .home-refresh-title { font-size:clamp(26px,2.6vw,36px); line-height:1.6; word-break:keep-all; }
+.home-community-player { position:relative; aspect-ratio:16/9; width:100%; border-radius:16px; overflow:hidden; background:#111; margin-top:36px; }
+.home-community-player > button { display:block; width:100%; height:100%; position:relative; padding:0; border:0; background:#111; cursor:pointer; }
+.home-community-player > button[hidden] { display:none; }
+.home-community-player img { display:block; width:100%; height:100%; object-fit:cover; }
+.home-community-play-icon { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; align-items:center; justify-content:center; width:84px; height:60px; border-radius:17px; background:#ef283e; color:#fff; font-size:28px; padding-left:4px; box-shadow:0 4px 24px #0004; transition:transform .2s; }
+.home-community-player > button:hover .home-community-play-icon { transform:translate(-50%,-50%) scale(1.06); }
+.home-community-player > button:focus-visible { outline:3px solid var(--brand-yellow); outline-offset:-4px; }
+.home-community-player iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.home-community-video-links { display:flex; justify-content:center; gap:24px; margin-top:18px; font-size:13px; }
+.home-community-video-links a, .home-community-video-links button { color:#bac4ad; text-decoration:underline; text-underline-offset:5px; }
+.home-community-video-links button { border:0; background:none; font:inherit; cursor:pointer; }
+@media(max-width:768px) { .home-community-eyebrow { font-size:14px; margin-bottom:20px; } .home-community-intro .home-refresh-title { font-size:25px; } .home-community-player { margin-top:26px; border-radius:10px; } .home-community-play-icon { width:64px; height:46px; border-radius:12px; font-size:23px; } }
