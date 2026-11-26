@@ -5031,3 +5031,25 @@ nav { flex: 1; }
 .home-flow-faq details p a { color:var(--brand-yellow); text-underline-offset:4px; }
 .home-final-secondary { display:block; width:fit-content; color:#c9cfbb; font-size:13px; line-height:1.8; margin-top:20px; text-underline-offset:5px; }
 @media(max-width:768px) { .home-concerns-grid { grid-template-columns:1fr; gap:14px; margin-top:24px; } .home-concern-card { padding:24px; } .home-concern-card h3 { font-size:22px; margin-top:14px; } .home-concern-card > p { font-size:14px; } .home-method-support { font-size:13px; } .home-method-support span { margin:0 4px; } .home-offer-meta .home-offer-fit { font-size:12px; } }
+
+/* Founder story and comparison reused from the user's own landing page. */
+.home-proof-coach .home-mentor-intro-kicker { line-height:1.9; }
+.home-proof-coach .home-mentor-intro-title { font-size:clamp(26px,2.6vw,36px); max-width:850px; line-height:1.5; }
+.home-mentor-intro-title > span { color:var(--brand-yellow); }
+.home-teaching-promise { color:#efeee7; font-size:clamp(21px,2.2vw,30px); line-height:1.7; font-weight:700; letter-spacing:-.035em; margin:36px 0 20px; }
+.home-teaching-promise strong { color:var(--brand-yellow); font-weight:800; }
+.home-program-compare { width:100%; table-layout:fixed; border-collapse:separate; border-spacing:0; margin-top:32px; font-size:15px; line-height:1.65; border:1px solid #34452e; border-radius:6px; overflow:hidden; }
+.home-program-compare th { text-align:left; font-size:18px; padding:22px; background:#262820; color:#e2e3d9; vertical-align:top; }
+.home-program-compare th:nth-child(2) { background:#194c31; color:var(--brand-yellow); }
+.home-program-compare td { padding:20px 22px; border-top:1px solid #343d2b; background:#171b14; vertical-align:top; color:#b8beae; }
+.home-program-compare td:nth-child(2) { background:#15271b; border-left:1px solid #34452e; color:#e7ecde; }
+.home-program-compare td > span:last-child { display:inline; }
+.home-compare-symbol { display:inline-block; margin-right:10px; color:#8a9580; font-size:19px; font-weight:700; vertical-align:top; }
+.home-program-compare td:nth-child(2) .home-compare-symbol { color:var(--brand-yellow); }
+.home-program-compare td > div { display:inline-block; max-width:calc(100% - 32px); vertical-align:top; }
+.home-program-compare td strong { font-size:15px; color:#edf1e5; font-weight:700; }
+.home-program-compare td p { color:#acbca2; font-size:13px; line-height:1.8; margin-top:6px; }
+.home-comparison-note { color:#9ba78f; font-size:12px; line-height:1.9; margin:18px 0; }
+@media(max-width:768px) { .home-proof-coach .home-mentor-intro-title { font-size:26px; } .home-proof-coach .home-mentor-intro-title br:nth-child(2) { display:none; } .home-teaching-promise { font-size:22px; margin-top:28px; } .home-program-compare { margin-top:24px; font-size:13px; } .home-program-compare th { padding:16px 12px; font-size:15px; } .home-program-compare td { padding:16px 12px; } .home-program-compare td strong { font-size:13px; } .home-program-compare td p { font-size:12px; } .home-compare-symbol { margin-right:6px; font-size:16px; } .home-program-compare td > div { max-width:calc(100% - 24px); } }
+
+.home-teaching-promise, .home-program-compare th, .home-program-compare td { word-break:keep-all; overflow-wrap:anywhere; }
