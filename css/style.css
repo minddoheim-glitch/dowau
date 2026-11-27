@@ -5135,3 +5135,5 @@ nav { flex: 1; }
 .layout-review-mode #home > .home-hero, .layout-review-mode #home > .home-flow-final { position:relative; }
 .layout-review-mode #home > .home-hero > .layout-order-label, .layout-review-mode #home > .home-flow-final > .layout-order-label { position:absolute; top:16px; left:16px; margin:0; }
 @media(max-width:768px) { .layout-review-mode .layout-order-label { font-size:12px; padding:7px 10px; } }
+
+.home-channel-section .home-belt-window { margin-top:20px; }
