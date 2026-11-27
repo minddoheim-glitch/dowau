@@ -5,9 +5,9 @@ document.addEventListener('DOMContentLoaded', () => {
     ['#home > .home-hero', '첫 화면'],
     ['#home-coach', '도와쌤 소개 · 가치증명'],
     ['#home-difference', '코칭 방식 비교'],
-    ['#home-community-intro', '커뮤니티 소개 영상'],
-    ['#home-results', '수강생 글 후기 · 성과 이미지'],
-    ['#home-student-videos', '수강생 후기 인터뷰 2편'],
+    [null, '소개 영상은 후기 벨트에 통합'],
+    [null, '통합 후기 벨트에 포함'],
+    ['#home-student-videos', '수강생 리얼 후기 · 영상 + 글'],
     ['#home-student-channels', '수강생 채널 소개 벨트'],
     ['#home-customer-concerns', '상담 전 고객 고민'],
     ['#home-coaching', '코칭 진행 방식'],
@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   ];
   document.body.classList.add('layout-review-mode');
   sections.forEach(([selector, title], index) => {
+    if (!selector) return;
     const target = document.querySelector(selector);
     if (!target) return;
     const label = document.createElement('div');

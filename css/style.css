@@ -5137,3 +5137,92 @@ nav { flex: 1; }
 @media(max-width:768px) { .layout-review-mode .layout-order-label { font-size:12px; padding:7px 10px; } }
 
 .home-channel-section .home-belt-window { margin-top:20px; }
+
+/* Home hero: retain background film behind the updated copy. */
+#home .home-hero-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+
+/* Unified reviews: two interviews lead the same loop as the written evidence. */
+.home-real-reviews-heading{text-align:center;margin-bottom:28px}
+.home-real-reviews-heading p{font-size:clamp(16px,1.7vw,22px);line-height:1.7;color:#aaa99f;margin-top:20px;word-break:keep-all}
+.home-real-reviews>.home-belt-controls{justify-content:flex-end}
+.home-real-reviews .home-belt-card{width:360px;display:flex;flex-direction:column}
+.home-real-reviews .home-belt-thumb{height:203px;flex-shrink:0}
+.home-real-reviews .home-student-video .home-belt-thumb img{object-fit:cover!important}
+.home-real-reviews .home-belt-copy{padding:24px;flex:1}
+.home-real-reviews .home-belt-copy h3{font-size:20px;line-height:1.5}
+.home-real-reviews-actions{text-align:center;margin-top:36px}
+.home-real-reviews-actions a{display:inline-block;background:var(--brand-green-deep);color:#fff;border-radius:40px;padding:16px 32px;border:0}
+@media(max-width:768px){.home-real-reviews .home-belt-card{width:280px}.home-real-reviews .home-belt-thumb{height:158px}.home-real-reviews .home-belt-copy{padding:20px}}
+
+/* Short customer concerns leading directly into the founder story. */
+#home-customer-concerns.home-concerns-story{text-align:center;padding-top:72px;padding-bottom:48px}
+.home-concerns-story .home-refresh-title{font-size:clamp(24px,3vw,38px);line-height:1.5;word-break:keep-all}
+.home-concern-statements{display:grid;gap:28px;max-width:920px;margin:48px auto 20px}
+.home-concern-statements p{margin:0;padding:28px 24px;background:linear-gradient(110deg,#173b2b,#1c4933);border-left:4px solid var(--brand-yellow);border-radius:6px;color:#fff;font-size:clamp(21px,2.5vw,32px);line-height:1.65;font-weight:600;word-break:keep-all}
+.home-concern-statements strong{color:var(--brand-yellow);font-weight:800}
+.home-concerns-story .home-concerns-note{font-size:12px;margin:0;color:#96998d}
+.home-concerns-bridge{font-size:clamp(17px,1.7vw,22px);line-height:1.9;color:#c7c8be;word-break:keep-all;max-width:850px;margin:40px auto 0}
+.home-concerns-bridge strong{color:#efeee7;font-weight:600}
+.home-concerns-empathy{font-size:clamp(20px,2.1vw,28px);font-weight:800;color:var(--brand-yellow);margin:28px auto 0;word-break:keep-all}
+#home-customer-concerns.home-concerns-story+#home-coach{border-top:0;padding-top:40px}
+@media(max-width:768px){#home-customer-concerns.home-concerns-story{padding-top:44px;padding-bottom:24px}.home-concern-statements{margin-top:28px;gap:18px}.home-concern-statements p{padding:22px 16px;font-size:20px}.home-concerns-bridge{margin-top:30px;font-size:16px}}
+
+/* Branding narrative and numbered penguin examples. */
+.home-concerns-story .home-concern-statements p{background:#386ced;border:0;border-radius:0;color:#fff}
+.home-concerns-story .home-concern-statements strong{color:#fff}
+.branding-story{max-width:850px;margin:64px auto 0}
+.branding-story p,.branding-ending{font-size:clamp(18px,2vw,25px);line-height:1.9;margin:32px 0;word-break:keep-all;color:#deded8}
+.branding-story h3{font-size:clamp(24px,2.7vw,36px);line-height:1.6;margin:48px 0 24px;font-weight:800;word-break:keep-all}
+.branding-story strong{color:#fff;font-weight:800}
+.branding-story .branding-equation{font-size:clamp(20px,2.4vw,30px);color:var(--brand-yellow);font-weight:800;padding:24px 8px;border-block:1px solid #ffffff26}
+.branding-book{display:block;width:170px;max-width:45%;height:auto;margin:32px auto}
+.branding-story .branding-pink{color:#f288b9}
+.branding-penguins{max-width:900px;margin:64px auto 0;text-align:left}
+.branding-penguins>h3{font-size:clamp(26px,3vw,40px);text-align:center;line-height:1.5;margin-bottom:56px;word-break:keep-all}
+.branding-penguins article{margin:0 0 64px}
+.branding-penguins h4{font-size:clamp(20px,2.3vw,30px);font-weight:600;line-height:1.6;margin:0 0 20px;word-break:keep-all}
+.branding-penguins h4 strong{color:#f17d7d;text-decoration:underline;text-underline-offset:6px;font-weight:800}
+.branding-penguins img{display:block;width:min(100%,520px);height:auto;border-radius:8px}
+.branding-ending{font-weight:700;margin-top:48px}
+@media(max-width:768px){.branding-story{margin-top:40px}.branding-story p{margin:24px 0;font-size:18px}.branding-penguins{margin-top:40px}.branding-penguins article{margin-bottom:40px}.branding-penguins>h3{margin-bottom:32px}}
+
+.branding-story h3,.branding-penguins>h3,.branding-penguins h4{color:#efeee7}
+
+/* Customer questions: one reading column, short lines, restrained emphasis. */
+.branding-customer-view{max-width:850px;margin:48px auto 0;text-align:center}
+.branding-same-penguin{font-size:clamp(18px,1.9vw,24px);line-height:1.9;color:#c6c7be;margin:0 auto 64px;word-break:keep-all}
+.branding-same-penguin strong{color:#efeee7;font-weight:600}
+.branding-customer-view h3{font-size:clamp(25px,2.8vw,36px);line-height:1.65;font-weight:700;color:#efeee7;margin:0 0 36px;word-break:keep-all}
+.branding-customer-view h3 strong{color:#84aaff;font-weight:800}
+.branding-customer-questions{list-style:none;padding:8px 28px;margin:0 auto 48px;max-width:760px;border:1px solid #ffffff26;border-radius:12px;background:#ffffff04;text-align:left}
+.branding-customer-questions li{display:flex;align-items:baseline;gap:18px;padding:22px 0;border-bottom:1px solid #ffffff1a}
+.branding-customer-questions li:last-child{border-bottom:0}
+.branding-customer-questions span{font-size:18px;font-weight:800;color:#84aaff;flex-shrink:0}
+.branding-customer-questions p{margin:0;font-size:clamp(18px,1.9vw,24px);line-height:1.6;color:#efeee7;word-break:keep-all}
+.branding-self-discovery{padding:36px 0 0}
+.branding-self-discovery>p{font-size:clamp(23px,2.5vw,32px);line-height:1.7;color:#efeee7;font-weight:600;margin:0;word-break:keep-all}
+.branding-self-discovery>p strong{font-weight:800}
+.branding-self-discovery .branding-self-discovery-reason{margin-top:36px;font-size:clamp(20px,2.2vw,28px);color:#c6c7be}
+.branding-self-discovery-reason strong{color:var(--brand-yellow)}
+@media(max-width:768px){.branding-same-penguin{margin-bottom:40px}.branding-customer-questions{padding:4px 18px;margin-bottom:28px}.branding-customer-questions li{gap:12px;padding:18px 0}.branding-self-discovery{padding-top:20px}.branding-customer-view{margin-top:32px}}
+
+/* Black/pink penguin dialogue with the three approved copy substitutions. */
+.branding-choice-story{max-width:850px;margin:72px auto 0;padding-top:64px;border-top:1px solid #ffffff26;text-align:center}
+.branding-choice-story>p,.branding-choice-close p{font-size:clamp(18px,2vw,25px);line-height:1.85;color:#c9cac2;margin:28px 0;word-break:keep-all}
+.branding-choice-story h3{font-size:clamp(25px,2.8vw,36px);line-height:1.6;color:#efeee7;font-weight:800;margin:24px 0 36px;word-break:keep-all}
+.branding-black-answers{margin:32px auto;padding:24px;background:#ffffff05;border-radius:10px;max-width:720px}
+.branding-black-answers p{font-size:clamp(18px,2vw,25px);color:#aaa;margin:12px 0;line-height:1.7;word-break:keep-all}
+.branding-choice-story .branding-choice-key{font-weight:800;color:#efeee7}
+.branding-choice-story .branding-pink-question{color:#f288b9;margin-top:56px}
+.branding-pink-answer{margin:0 auto 40px;padding:12px 32px;border:1px solid #f288b944;border-left:4px solid #f288b9;border-radius:8px;background:#f288b908;text-align:left;max-width:780px}
+.branding-pink-answer p{color:#efeee7;font-size:clamp(18px,1.9vw,24px);line-height:1.9;margin:24px 0;word-break:keep-all}
+.branding-choice-close{margin-top:56px}
+.branding-choice-close strong{color:#efeee7;font-weight:800}
+.branding-choice-story .branding-choice-invite{font-size:clamp(28px,3.3vw,44px);font-weight:800;line-height:1.55;color:#f288b9;margin:56px 0 16px}
+@media(max-width:768px){.branding-choice-story{margin-top:44px;padding-top:40px}.branding-pink-answer{padding:4px 20px}.branding-choice-close{margin-top:40px}}
+
+/* Customer's view: identical claims, then price competition. */
+.branding-choice-scene{display:block;width:100%;height:auto;max-width:850px;margin:32px auto 40px;border-radius:10px}
+.branding-choice-story .branding-same-point{font-size:clamp(29px,3.4vw,44px);font-weight:800;color:var(--brand-yellow);line-height:1.5;margin:24px auto 36px}
+.branding-choice-story .branding-price-consequence{margin:0 auto;padding:28px 20px;max-width:720px;border-block:1px solid #ffffff26;line-height:1.9}
+.branding-price-consequence strong{color:#efeee7;font-weight:800}
