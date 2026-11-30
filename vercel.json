@@ -12,7 +12,12 @@
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.dowwalabs.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.dowwalabs.com"
+        }
+      ],
       "destination": "https://dowwalabs.com/$1",
       "statusCode": 301
     }
@@ -47,5 +52,10 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/reviews.py": {
+      "includeFiles": "data/one-day-reviews.json"
+    }
+  }
 }

@@ -5226,3 +5226,63 @@ nav { flex: 1; }
 .branding-choice-story .branding-same-point{font-size:clamp(29px,3.4vw,44px);font-weight:800;color:var(--brand-yellow);line-height:1.5;margin:24px auto 36px}
 .branding-choice-story .branding-price-consequence{margin:0 auto;padding:28px 20px;max-width:720px;border-block:1px solid #ffffff26;line-height:1.9}
 .branding-price-consequence strong{color:#efeee7;font-weight:800}
+
+/* Four programs with generous spacing and landscape thumbnails. */
+#home-offers{padding-top:80px;padding-bottom:80px}
+#home-offers .home-offer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 40px;margin-top:48px}
+#home-offers .home-offer-thumb{aspect-ratio:16/9;padding:28px 20px;border-radius:16px;gap:16px}
+#home-offers .home-offer-thumb>strong{font-size:clamp(28px,3.2vw,48px);line-height:1.12;letter-spacing:-.04em}
+#home-offers .home-offer-kicker{font-size:14px}
+#home-offers .home-offer-action{font-size:13px}
+#home-offers .home-offer-meta{padding-top:24px}
+#home-offers .home-offer-meta h3{font-size:clamp(19px,1.7vw,25px);line-height:1.5;margin:0 0 10px}
+#home-offers .home-offer-meta .home-offer-fit{font-size:14px;margin:0 0 14px}
+#home-offers .home-offer-meta>strong{font-size:21px}
+#home-offers .home-offer-inquiry{margin-top:64px}
+@media(max-width:1000px){#home-offers .home-offer-grid{gap:56px 24px}#home-offers .home-offer-thumb{padding:20px 12px;gap:12px}#home-offers .home-offer-thumb>strong{font-size:30px}}
+@media(max-width:600px){#home-offers{padding-block:48px}#home-offers .home-offer-grid{grid-template-columns:1fr;gap:48px;margin-top:32px}#home-offers .home-offer-thumb{padding:28px 20px}#home-offers .home-offer-thumb>strong{font-size:40px}#home-offers .home-offer-meta{padding-top:20px}#home-offers .home-offer-inquiry{margin-top:44px}}
+
+/* Program catalog: removed introductory and supporting copy per request. */
+#home-offers .home-offer-grid{margin-top:0}
+#home-offers .home-offer-free .home-offer-meta{display:none}
+
+/* Public one-day class reviews, separate from the interview belt. */
+#home-one-day-reviews .home-real-reviews-heading{text-align:center;margin-bottom:28px}
+#home-one-day-reviews .home-belt-card{width:360px;min-height:360px}
+#home-one-day-reviews .home-belt-copy{height:100%;padding:28px;display:flex;flex-direction:column}
+#home-one-day-reviews .one-day-review-label{font-size:12px;color:#aaa99f;margin-bottom:20px}
+#home-one-day-reviews .home-belt-copy h3{font-size:21px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:98px;margin-bottom:20px}
+#home-one-day-reviews .home-belt-copy p{font-size:15px;line-height:1.8;color:#b9bcb0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 26px}
+#home-one-day-reviews .one-day-review-link{margin-top:auto;color:#eeee6a;font-size:14px}
+#home-one-day-reviews .home-belt-track{animation-duration:var(--one-day-belt-duration,133s)}
+#home-one-day-reviews .home-real-reviews-actions{text-align:center;margin-top:28px}
+@media(max-width:768px){#home-one-day-reviews .home-belt-card{width:280px}#home-one-day-reviews .home-belt-copy{padding:24px}#home-one-day-reviews .home-belt-copy h3{font-size:19px;min-height:89px}}
+
+/* Conversational concerns: compact blue panels staggered left and right. */
+#home-customer-concerns .home-concern-statements{display:flex;flex-direction:column;gap:24px;max-width:920px;margin:36px auto 20px}
+#home-customer-concerns .home-concern-statements p{box-sizing:border-box;width:88%;align-self:flex-start;padding:18px 28px;min-height:0;text-align:left;font-size:clamp(20px,2.2vw,28px);line-height:1.6;font-weight:500;border-radius:6px}
+#home-customer-concerns .home-concern-statements p:nth-child(even){align-self:flex-end}
+#home-customer-concerns .home-concern-statements strong{font-weight:750}
+@media(max-width:600px){#home-customer-concerns .home-concern-statements{gap:16px;margin-top:28px}#home-customer-concerns .home-concern-statements p{width:94%;padding:14px 18px;font-size:18px;line-height:1.65}}
+
+/* Updated comparison: eight corresponding benefits. */
+.home-landing-compare-panel ul{grid-template-rows:repeat(8,minmax(94px,auto))}
+@media(max-width:768px){.home-landing-compare-panel ul{grid-template-rows:repeat(8,minmax(80px,auto))}}
+
+/* Program selection, consultation steps and closing invitation. */
+#home-offers .home-offers-intro{margin-bottom:40px;text-align:center}
+#home-offers .home-offers-intro p{margin:14px 0 0;color:#aeb0a6;font-size:16px;line-height:1.8}
+#home-consult-process{text-align:center;padding-block:64px}
+.home-consult-steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:36px 0 0;text-align:left}
+.home-consult-steps li{padding:28px 24px;background:#171b14;border:1px solid #343d2b;border-radius:12px}
+.home-consult-steps li>span{color:var(--brand-yellow);font-size:13px;font-weight:700}
+.home-consult-steps h3{font-size:22px;line-height:1.4;margin:14px 0 12px;color:#f0efe8}
+.home-consult-steps p{font-size:14px;line-height:1.8;color:#b4b9ac;margin:0;word-break:keep-all}
+#home-consult-invite{position:relative;isolation:isolate;overflow:hidden;border:0;border-radius:16px;padding:64px 40px;margin-bottom:48px;background:linear-gradient(90deg,rgba(7,20,14,.94),rgba(7,20,14,.65)),url('/image/program-hero-poster.jpg') center/cover}
+.home-consult-invite-content{max-width:720px;position:relative}
+.home-consult-invite-content>p{font-size:17px;line-height:1.7;color:#d4dfd1;margin:0 0 14px;word-break:keep-all}
+.home-consult-invite-content h2{font-size:clamp(28px,3.4vw,42px);line-height:1.5;letter-spacing:-.04em;color:#fff;margin:0 0 28px;word-break:keep-all}
+.home-consult-button{display:inline-flex;align-items:center;gap:28px;border-radius:999px;padding:17px 28px;background:var(--brand-yellow);color:#141a10;text-decoration:none;font-size:16px;font-weight:750;transition:background .2s}
+.home-consult-button:hover{background:#fff38a}
+.home-consult-button:focus-visible{outline:3px solid #fff;outline-offset:5px}
+@media(max-width:768px){.home-consult-steps{grid-template-columns:1fr;gap:14px}.home-consult-steps li{padding:24px}.home-consult-steps h3{margin:10px 0}.home-consult-steps p br{display:none}#home-consult-process{padding-block:44px}#home-consult-invite{padding:40px 24px}.home-consult-invite-content>p{font-size:15px}#home-offers .home-offers-intro p{font-size:14px}}

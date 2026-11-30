@@ -68,7 +68,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
   document.querySelectorAll('.home-belt-window').forEach(refreshBelt);
+  document.addEventListener('reviews:updated', () => {
+    const belt = document.getElementById('one-day-review-belt');
+    if (belt) refreshBelt(belt);
+  });
   const homeBelt = document.getElementById('home-youtube-belt');
+  if (!homeBelt) return;
   const grids = ['ytGrid2', 'ytGrid'].map(id => document.getElementById(id)).filter(Boolean);
   let lastSignature = '';
   function syncHomeVideos() {
