@@ -5286,3 +5286,58 @@ nav { flex: 1; }
 .home-consult-button:hover{background:#fff38a}
 .home-consult-button:focus-visible{outline:3px solid #fff;outline-offset:5px}
 @media(max-width:768px){.home-consult-steps{grid-template-columns:1fr;gap:14px}.home-consult-steps li{padding:24px}.home-consult-steps h3{margin:10px 0}.home-consult-steps p br{display:none}#home-consult-process{padding-block:44px}#home-consult-invite{padding:40px 24px}.home-consult-invite-content>p{font-size:15px}#home-offers .home-offers-intro p{font-size:14px}}
+
+/* Two-menu navigation preview, retaining existing page content and routes. */
+.simple-top-navigation #app{flex-direction:column;height:100dvh}
+.simple-top-navigation #sidebar,.simple-top-navigation #mobile-header,.simple-top-navigation #sidebar-backdrop{display:none!important}
+.simple-top-navigation #main{padding:0!important;margin:0;width:100%;min-height:0}
+.canvas-topbar{display:flex;align-items:center;gap:56px;min-height:100px;box-sizing:border-box;padding:22px 48px;background:#fff;border-bottom:1px solid #e8e8e8;flex-shrink:0;z-index:100}
+.canvas-topbar-logo{display:block;width:290px;height:50px;flex-shrink:0;overflow:hidden}
+.canvas-topbar-logo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.canvas-topbar nav{display:flex;align-items:center;gap:36px}
+.canvas-topbar nav a{color:#111;text-decoration:none;font-size:21px;font-weight:750;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent}
+.canvas-topbar nav a:hover,.canvas-topbar nav a[aria-current="page"]{border-color:#111}
+.canvas-topbar a:focus-visible{outline:2px solid #111;outline-offset:5px}
+.canvas-classroom-shortcut{max-width:1240px;padding:24px 40px 0;margin:auto;text-align:right}
+.canvas-classroom-shortcut a{font-size:14px;font-weight:650;color:#efeee7;text-decoration:none}
+@media(max-width:768px){.canvas-topbar{min-height:80px;padding:16px 20px;gap:28px}.canvas-topbar-logo{width:220px;height:38px}.canvas-topbar nav{gap:20px}.canvas-topbar nav a{font-size:17px}}
+@media(max-width:500px){.canvas-topbar{padding:14px 16px;min-height:68px;gap:18px;justify-content:space-between}.canvas-topbar-logo{width:150px;height:28px}.canvas-topbar nav{gap:16px}.canvas-topbar nav a{font-size:14px}.canvas-classroom-shortcut{padding:18px 24px 0}}
+
+/* Footer directory keeps secondary pages accessible under the two top menus. */
+.canvas-footer{border-top:1px solid #30342d;background:#171a15;color:#efeee7;padding:56px 40px 28px}
+.canvas-footer-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px 40px}
+.canvas-footer-brand strong{font-size:24px;letter-spacing:-.05em}
+.canvas-footer-brand p{font-size:14px;line-height:1.85;color:#aeb3a6;margin:16px 0 0}
+.canvas-footer-menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.canvas-footer-menu h2{font-size:14px;font-weight:700;color:#f0ef78;margin:0 0 18px;line-height:1.6}
+.canvas-footer-menu a{display:block;width:fit-content;text-decoration:none;color:#c1c6b9;font-size:14px;line-height:1.7;margin-bottom:12px;word-break:keep-all}
+.canvas-footer-menu a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.canvas-footer-menu a:focus-visible{outline:2px solid #efee78;outline-offset:4px}
+.canvas-footer-copyright{grid-column:1/-1;margin:8px 0 0;padding-top:24px;border-top:1px solid #30342d;color:#858c7c;font-size:12px}
+@media(max-width:1000px){.canvas-footer-inner{grid-template-columns:1fr}.canvas-footer-menu{gap:24px}.canvas-footer-brand p br{display:none}}
+@media(max-width:600px){.canvas-footer{padding:36px 24px 24px}.canvas-footer-menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.canvas-footer-brand strong{font-size:22px}}
+
+/* Landing stays standalone; program and resource pages use the sidebar directory. */
+.canvas-directory-toggle{display:none}
+.simple-top-navigation:not(.show-directory) .canvas-footer{display:none}
+.simple-top-navigation.show-directory #app{display:grid;grid-template-columns:280px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+.simple-top-navigation.show-directory .canvas-topbar{grid-column:1/-1;grid-row:1}
+.simple-top-navigation.show-directory #sidebar{display:flex!important;position:static;grid-column:1;grid-row:2;width:280px;height:100%;min-height:0;transform:none}
+.simple-top-navigation.show-directory #main{grid-column:2;grid-row:2;min-width:0}
+@media(max-width:768px){
+ .simple-top-navigation.show-directory #app{grid-template-columns:minmax(0,1fr)}
+ .simple-top-navigation.show-directory #main{grid-column:1}
+ .simple-top-navigation.show-directory #sidebar{position:fixed;top:80px;left:0;height:calc(100dvh - 80px);transform:translateX(-100%);z-index:110}
+ .simple-top-navigation.show-directory #sidebar.open{transform:translateX(0)}
+ .simple-top-navigation.show-directory #sidebar-backdrop{display:block!important;z-index:105;top:80px}
+ .simple-top-navigation.show-directory .canvas-directory-toggle{display:block;border:0;background:transparent;color:#111;font-size:23px;padding:4px;cursor:pointer}
+ .simple-top-navigation.show-directory .canvas-topbar{gap:16px}
+ .simple-top-navigation.show-directory .canvas-topbar-logo{width:180px;height:32px}
+}
+@media(max-width:500px){
+ .simple-top-navigation.show-directory #sidebar{top:68px;height:calc(100dvh - 68px)}
+ .simple-top-navigation.show-directory #sidebar-backdrop{top:68px}
+ .simple-top-navigation.show-directory .canvas-topbar{gap:10px}
+ .simple-top-navigation.show-directory .canvas-topbar-logo{width:120px;height:23px}
+ .simple-top-navigation.show-directory .canvas-topbar nav{gap:12px}
+}

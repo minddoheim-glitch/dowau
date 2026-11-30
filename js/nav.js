@@ -1,4 +1,10 @@
 function nav(pageId) {
+  const directory = pageId !== 'home';
+  document.body.classList.toggle('show-directory', directory);
+  document.querySelectorAll('[data-top-page]').forEach(a => {
+    if ((a.dataset.topPage === 'catalog' && directory) || (a.dataset.topPage === 'home' && !directory)) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
   document.querySelectorAll('.page').forEach(p => p.style.display = 'none');
   document.querySelectorAll('.nav-a').forEach(a => a.classList.remove('active'));
 

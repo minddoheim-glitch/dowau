@@ -62,7 +62,7 @@
   <!-- 홈 히어로 배경 우선 로드 (LCP 최적화) -->
   <link rel="preload" as="image" href="image/hero5.jpg" fetchpriority="high" />
 
-  <link rel="stylesheet" href="css/style.css?v=consult-process-20261130-1" />
+  <link rel="stylesheet" href="css/style.css?v=landing-directory-20261130-1" />
 
   <!-- JSON-LD 구조화 데이터 (검색 결과 리치 스니펫 + AI 검색엔진용) -->
   <script type="application/ld+json">
@@ -185,8 +185,14 @@
   }
   </script>
 </head>
-<body>
+<body class="simple-top-navigation">
 <div id="app">
+  <header class="canvas-topbar">
+    <button class="canvas-directory-toggle" type="button" onclick="toggleSidebar()" aria-label="전체 메뉴 열기">☰</button>
+    <a class="canvas-topbar-logo" href="#home" onclick="nav('home'); return false" aria-label="비즈니스 캔버스 홈"><img src="image/brand/business-canvas-black-brush.png" alt="비즈니스 캔버스"></a>
+    <nav aria-label="주요 메뉴"><a href="#catalog" data-top-page="catalog" onclick="nav('catalog'); return false">프로그램</a><a href="#home" data-top-page="home" onclick="nav('home'); return false">1:1 컨설팅</a></nav>
+  </header>
+
 
   <!-- ── Sidebar ── -->
   <aside id="sidebar">
@@ -981,7 +987,7 @@
     </section>
 
 
-    <section id="catalog" class="page course-page">
+    <section id="catalog" class="page course-page"><div class="canvas-classroom-shortcut"><a href="https://class.outlierlabs.kr/roadmap" target="_blank" rel="noopener noreferrer">내 강의실 →</a></div>
       <div class="course-content"><h1>프로그램</h1>
         <div class="course-tabs" aria-label="프로그램 분류"><button type="button" data-course-tab="all" aria-pressed="true">전체</button><button type="button" data-course-tab="VOD" aria-pressed="false">VOD</button></div>
         <div class="course-toolbar"><label class="course-type"><span class="course-sr">상품 유형</span><select id="course-type" aria-label="상품 유형"><option value="all">상품 유형</option><option value="VOD">강의</option><option value="코칭">코칭</option><option value="전자책">전자책</option></select></label><div class="course-search-controls"><label><span class="course-sr">검색 범위</span><select id="course-scope" aria-label="검색 범위"><option value="all">전체</option><option value="title">강의명</option><option value="coach">강사</option></select></label><label class="course-search"><span aria-hidden="true" class="course-search-icon"></span><span class="course-sr">프로그램 검색</span><input id="course-query" type="search" placeholder="검색어 입력" aria-label="프로그램 검색"></label></div></div>
@@ -1292,14 +1298,26 @@
 
     </section>
 
+
+    <footer class="canvas-footer" aria-label="전체 메뉴">
+      <div class="canvas-footer-inner">
+        <div class="canvas-footer-brand"><strong>비즈니스 캔버스</strong><p>대표님의 경험과 강점을<br>고객이 찾는 콘텐츠로.</p></div>
+        <nav class="canvas-footer-menu" aria-label="하단 전체 메뉴">
+          <div><h2>프로그램</h2><a href="#catalog" onclick="nav('catalog'); return false">전체 프로그램</a><a href="#free-class" onclick="nav('free-class'); return false">무료 강의</a><a href="#ebook" onclick="nav('ebook'); return false">무료 전자책</a><a href="https://class.outlierlabs.kr/roadmap" target="_blank" rel="noopener noreferrer">내 강의실 ↗</a></div>
+          <div><h2>컨설팅</h2><a href="#home" onclick="nav('home'); return false">1:1 컨설팅 소개</a><a href="#apply" onclick="nav('apply'); return false">무료 상담 안내</a><a href="#coaching-videos" onclick="nav('coaching-videos'); return false">코칭 영상</a><a href="https://pf.kakao.com/_xotYHn" target="_blank" rel="noopener noreferrer">카카오톡 문의 ↗</a></div>
+          <div><h2>도와쌤과 수강생</h2><a href="#story" onclick="nav('story'); return false">코치 스토리</a><a href="#portfolio" onclick="nav('portfolio'); return false">수강생 사례</a><a href="https://cafe.naver.com/f-e/cafes/31547366/menus/20" target="_blank" rel="noopener noreferrer">원데이 후기 ↗</a></div>
+          <div><h2>콘텐츠</h2><a href="#blog" onclick="nav('blog'); return false">실전 칼럼</a><a href="#youtube" onclick="nav('youtube'); return false">유튜브 영상</a></div>
+        </nav>
+        <p class="canvas-footer-copyright">© 2026 비즈니스 캔버스. All rights reserved.</p>
+      </div>
+    </footer>
   </main>
 </div>
 
-<script src="js/nav.js"></script>
+<script src="js/nav.js?v=landing-directory-20261130-1"></script>
 <script src="js/structure.js"></script>
 <script src="js/free-class.js"></script>
 <script src="js/community-video.js"></script>
-<script src="js/layout-review.js?v=consult-process-20261130-1"></script>
 <script>
   function initAutoScroll(track, speed) {
     track.innerHTML += track.innerHTML;
@@ -1680,6 +1698,6 @@
     counters.forEach(c => obs.observe(c));
   })();
 </script>
-<script src="js/one-day-reviews.js?v=consult-process-20261130-1"></script>
+<script src="js/one-day-reviews.js?v=landing-directory-20261130-1"></script>
 </body>
 </html>
