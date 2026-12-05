@@ -5442,3 +5442,21 @@ nav { flex: 1; }
 .simple-top-navigation #sidebar .drawer-more .nav-a{font-size:14px;color:#627068;min-height:44px;padding-top:11px;padding-bottom:11px}
 .simple-top-navigation #sidebar .sidebar-footer{padding:20px 26px;margin-top:auto;border-top:0;color:#939c96;font-size:11px}
 .simple-top-navigation #sidebar a:focus-visible,.simple-top-navigation #sidebar summary:focus-visible,.simple-top-navigation #sidebar button:focus-visible{outline:2px solid #047857;outline-offset:2px}
+
+/* Five-item menu review: student cases and written reviews share one destination. */
+#portfolio .student-stories-header{padding:48px max(24px,calc((100% - 1160px)/2)) 0;background:#fff;color:#111827;font-family:'Dowa UI',Pretendard,sans-serif}
+#portfolio .student-stories-header h1{font-size:32px;font-weight:700;line-height:1.4;margin:0 0 12px}
+#portfolio .student-stories-header>p{color:#67736c;font-size:16px;line-height:1.7;margin:0 0 28px}
+#portfolio .student-stories-tabs{display:flex;gap:26px;border-bottom:1px solid #e5e9e6}
+#portfolio .student-stories-tabs button{border:0;border-bottom:2px solid transparent;padding:14px 0;background:none;color:#758078;font:inherit;font-size:16px;cursor:pointer}
+#portfolio .student-stories-tabs button[aria-selected=true]{color:#047857;border-bottom-color:#047857;font-weight:600}
+#portfolio .student-stories-tabs button:focus-visible{outline:2px solid #047857;outline-offset:4px}
+#portfolio [role=tabpanel][hidden]{display:none!important}
+#student-reviews{padding:32px max(24px,calc((100% - 1160px)/2)) 60px;background:#fff}
+.student-written-reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.student-written-reviews .catalog-review-card{min-width:0;min-height:0;margin:0;padding:24px;font-family:'Dowa UI',Pretendard,sans-serif}
+.student-cafe-link{display:block;width:fit-content;margin:32px auto 0;color:#047857;font-size:14px;text-decoration:none}
+#catalog .catalog-resources{display:flex;flex-wrap:wrap;gap:12px;padding:0 max(24px,calc((100% - 1240px)/2)) 24px;background:#fff;font-size:14px;line-height:1.6;color:#7b857e}
+#catalog .catalog-resources a{color:#047857;text-decoration:none}
+.footer-content-links{display:flex;gap:18px;margin-bottom:18px;font-size:13px;flex:initial}
+@media(max-width:768px){#portfolio .student-stories-header{padding:30px 20px 0}#portfolio .student-stories-header h1{font-size:26px}#student-reviews{padding:24px 20px 40px}.student-written-reviews{grid-template-columns:1fr}}
