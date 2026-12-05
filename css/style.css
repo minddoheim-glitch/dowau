@@ -5378,19 +5378,10 @@ nav { flex: 1; }
 /* Bright online-course storefront: USP, three offerings, then testimonials. */
 #catalog{background:#fff;color:#17211c}
 #catalog .catalog-usp{text-align:center;background:#f3f8f5;border-bottom:1px solid #e5ece7;padding:52px 24px 48px}
-#catalog .catalog-usp-eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;color:#047857;margin:0 0 14px}
+#catalog .catalog-usp-eyebrow{font-size:16px;font-weight:500;letter-spacing:0;color:#047857;margin:0 0 16px;line-height:1.7;word-break:keep-all}
 #catalog .catalog-usp h1{font-size:38px;font-weight:850;line-height:1.4;letter-spacing:-.04em;color:#111827;margin:0 0 16px}
 #catalog .catalog-usp>p:last-child{font-size:17px;font-weight:400;color:#56665c;line-height:1.8;margin:0}
 #catalog .course-content{max-width:1240px;box-sizing:border-box;margin:auto;padding:38px 28px 40px}
-#catalog .catalog-tools{margin:0 0 24px;color:#475569}
-#catalog .catalog-tools>summary{font-size:12px;text-align:right;cursor:pointer;list-style:none;padding:8px 0}
-#catalog .catalog-tools>summary::after{content:' ＋'}
-#catalog .catalog-tools[open]>summary::after{content:' −'}
-#catalog .course-tabs{border-color:#e2e8e3;margin-top:14px}
-#catalog .course-tabs button{color:#647168;font-weight:500}
-#catalog .course-tabs button[aria-pressed="true"]{color:#047857;border-color:#047857;font-weight:750}
-#catalog .course-toolbar select,#catalog .course-search{background:#fff;color:#334155;border-color:#d7dfd9}
-#catalog .course-search input{color:#111827}#catalog .course-search input::placeholder{color:#7b897f}
 #catalog .course-title{font-size:20px;line-height:1.6;color:#111827;font-weight:750;margin-top:12px}
 #catalog .course-title:hover{color:#047857}
 #catalog .course-price{font-size:21px;color:#111827;margin-top:10px;font-weight:750}
@@ -5413,3 +5404,12 @@ nav { flex: 1; }
 @media(max-width:768px){#catalog .catalog-usp{padding:38px 20px}#catalog .catalog-usp h1{font-size:30px}#catalog .catalog-usp>p:last-child{font-size:15px}#catalog .course-content{padding:24px 20px 32px}#catalog .course-title{font-size:18px}#catalog .course-price{font-size:19px}}
 
 #free-class .free-class-topbar a,#free-class .free-class-profile a{color:#047857}
+
+#catalog .catalog-usp h1{word-break:keep-all;text-wrap:balance}
+#catalog .catalog-usp>p:last-child{word-break:keep-all}
+@media(max-width:768px){#catalog .catalog-usp-eyebrow{font-size:14px}#catalog .catalog-usp h1{font-size:28px}#catalog .catalog-usp>p:last-child br{display:none}}
+/* Shared offer amounts come from the classroom's admin-managed storefront. */
+#catalog .course-product-note{font-size:13px;line-height:1.7;color:#647168;margin:6px 0 0;font-weight:400}
+.canvas-purchase-summary{max-width:1160px;margin:32px auto;padding:28px;display:flex;justify-content:space-between;gap:28px;border:1px solid #dce6df;border-radius:16px;background:#fff;color:#111827}
+.canvas-purchase-summary h2{font-size:26px;margin:8px 0 10px;font-weight:800}.canvas-purchase-summary p,.canvas-purchase-summary span{font-size:14px;line-height:1.7;color:#56665c}.canvas-purchase-summary strong{font-size:28px;font-weight:800}.canvas-purchase-summary a{display:block;text-align:center;padding:14px 22px;border-radius:8px;background:#047857;color:#fff;font-weight:700;margin-top:14px}.canvas-purchase-summary a[aria-disabled=true]{background:#e5e7eb;color:#64748b;cursor:default}.canvas-purchase-summary .course-product-status{font-size:12px;margin-top:10px}
+@media(max-width:768px){.canvas-purchase-summary{margin:20px;flex-direction:column;padding:22px}.canvas-purchase-summary h2{font-size:23px}}
