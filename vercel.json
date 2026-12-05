@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/signup",
+      "destination": "https://class.outlierlabs.kr/login?mode=signup&next=%2Froadmap",
+      "statusCode": 307
+    },
+    {
       "source": "/enroll",
       "destination": "https://class.outlierlabs.kr/enroll/canvas",
       "statusCode": 307
