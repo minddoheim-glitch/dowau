@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const offer = data.offers?.find(item => item.id === 'canvas');
       if (!offer || !Number.isSafeInteger(offer.amount) || offer.amount <= 0 || typeof offer.open !== 'boolean') throw new Error('상품 형식 오류');
       prices.forEach(el => el.textContent = new Intl.NumberFormat('ko-KR').format(offer.amount) + '원');
+      document.querySelectorAll('[data-product-note="canvas"]').forEach(el => el.textContent = offer.open ? '12주 · 무제한 컨설팅 · VOD 평생' : '현재 모집 마감');
       enrollLinks.forEach(link => {
         if (offer.open) { link.href = '/enroll'; link.removeAttribute('aria-disabled'); }
         else { link.removeAttribute('href'); link.setAttribute('aria-disabled', 'true'); }
