@@ -5421,3 +5421,24 @@ nav { flex: 1; }
 @media(max-width:768px){.class-offer-wrap{padding:24px 20px 50px}.class-offer-layout{grid-template-columns:1fr;gap:24px}.class-offer-cover{max-width:300px;margin:auto}.class-offer-copy{padding-top:0}.class-offer-copy h1{font-size:29px}.class-offer-lead{font-size:16px}}
 
 .free-class-cover.edited-cover{display:block;padding:0;background:#101212;min-height:0;height:420px}.free-class-cover.edited-cover img{border-radius:inherit}@media(max-width:768px){.free-class-cover.edited-cover{height:360px}}
+
+/* Compact navigation drawer: six primary destinations, secondary links on demand. */
+.simple-top-navigation #sidebar,.simple-top-navigation.show-directory #sidebar{padding-top:0;font-family:'Dowa UI',Pretendard,sans-serif;box-sizing:border-box}
+.simple-top-navigation #sidebar .drawer-brand{display:block;padding:30px 24px 26px;margin-right:40px;color:#111827;font-size:22px;font-weight:700;text-decoration:none;letter-spacing:-.5px}
+.simple-top-navigation #sidebar .canvas-menu-close{top:22px;right:19px;display:grid;place-items:center;width:36px;height:36px;font-size:26px;line-height:1;border-radius:8px}
+.simple-top-navigation #sidebar .canvas-menu-close:hover{background:#f3f4f6}
+.simple-top-navigation #sidebar .drawer-links{padding:0 12px 20px;flex:initial}
+.simple-top-navigation #sidebar .nav-a{box-sizing:border-box;min-height:48px;padding:13px 14px;margin:2px 0;border:0;border-radius:8px;font-size:16px;font-weight:500;line-height:1.5;letter-spacing:-.2px;color:#28332f;gap:8px}
+.simple-top-navigation #sidebar .nav-a::before{display:none}
+.simple-top-navigation #sidebar .nav-a.active{font-weight:600;background:#edf7f1;color:#047857}
+.simple-top-navigation #sidebar .drawer-classroom{font-weight:600}
+.simple-top-navigation #sidebar .drawer-external{color:#89928d;font-size:14px}
+.simple-top-navigation #sidebar .drawer-more{margin-top:16px;padding-top:12px;border-top:1px solid #edf0ee}
+.simple-top-navigation #sidebar .drawer-more summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:10px 14px;box-sizing:border-box;cursor:pointer;list-style:none;color:#77817c;font-size:14px;font-weight:500}
+.simple-top-navigation #sidebar .drawer-more summary::-webkit-details-marker{display:none}
+.simple-top-navigation #sidebar .drawer-more summary::after{display:none}
+.simple-top-navigation #sidebar .drawer-more-mark{font-size:19px;font-weight:400}
+.simple-top-navigation #sidebar .drawer-more[open] .drawer-more-mark{transform:rotate(45deg)}
+.simple-top-navigation #sidebar .drawer-more .nav-a{font-size:14px;color:#627068;min-height:44px;padding-top:11px;padding-bottom:11px}
+.simple-top-navigation #sidebar .sidebar-footer{padding:20px 26px;margin-top:auto;border-top:0;color:#939c96;font-size:11px}
+.simple-top-navigation #sidebar a:focus-visible,.simple-top-navigation #sidebar summary:focus-visible,.simple-top-navigation #sidebar button:focus-visible{outline:2px solid #047857;outline-offset:2px}

@@ -197,46 +197,25 @@
   <!-- ── Sidebar ── -->
   <aside id="sidebar" aria-label="전체 메뉴" inert>
     <button class="canvas-menu-close" type="button" onclick="closeSidebar()" aria-label="전체 메뉴 닫기">×</button>
-    <div class="sidebar-logo" onclick="nav('home')">
-      <div class="sidebar-logo-box"><span class="canvas-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="canvas-wordmark"><span class="canvas-wordmark-kicker">유튜브</span><span>비즈니스 캔버스</span></span></div>
-      <div class="sidebar-logo-sub">유튜브 사업 코칭</div>
-    </div>
-
-    <nav aria-label="주 메뉴">
-      <div class="nav-group">
-        <div class="nav-category">홈</div>
-        <a class="nav-a active" data-page="home" onclick="nav('home')">홈</a>
-      </div>
-      <div class="nav-group sidebar-shortcuts"><div class="nav-category">바로가기</div><a class="nav-a" data-page="apply" onclick="nav('apply')">무료 진단 안내</a>
-        <a class="nav-a" href="/classroom" onclick="closeSidebar()">내 강의실</a>
-      </div>
-      <div class="nav-group">
-        <div class="nav-category">강의 · 코칭</div>
-        <a class="nav-a" href="#catalog" data-page="catalog" onclick="nav('catalog'); return false">온라인 강의</a>
-        <a class="nav-a" data-page="program" onclick="nav('program')">유튜브 비즈니스 캔버스</a>
-      </div>
-      <div class="nav-group">
-        <div class="nav-category">수강생 포트폴리오</div>
-        <a class="nav-a" data-page="portfolio" onclick="nav('portfolio')">수강생 사례 전체</a>
-        <a class="nav-a" href="https://cafe.naver.com/f-e/cafes/31547366/menus/20?viewType=L" target="_blank" rel="noopener noreferrer" onclick="closeSidebar()">원데이 후기 <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="nav-group">
-        <div class="nav-category">코치 소개</div>
-        <a class="nav-a" data-page="story" onclick="nav('story')">코치 스토리</a>
-      </div>
-      <div class="nav-group">
-        <div class="nav-category">회원 전용</div>
+    <a class="drawer-brand" href="#catalog" onclick="nav('catalog'); return false">도와랩스</a>
+    <nav aria-label="주 메뉴" class="drawer-links">
+      <a class="nav-a" href="#catalog" data-page="catalog" onclick="nav('catalog'); return false">온라인 강의</a>
+      <a class="nav-a drawer-classroom" href="/classroom" onclick="closeSidebar()">내 강의실</a>
+      <a class="nav-a" href="#program" data-page="program" onclick="nav('program'); return false">무제한 컨설팅</a>
+      <a class="nav-a" href="#apply" data-page="apply" onclick="nav('apply'); return false">무료 진단 안내</a>
+      <a class="nav-a" href="https://cafe.naver.com/f-e/cafes/31547366/menus/20?viewType=L" target="_blank" rel="noopener noreferrer" onclick="closeSidebar()">수강생 후기 <span class="drawer-external" aria-hidden="true">↗</span></a>
+      <a class="nav-a" href="#story" data-page="story" onclick="nav('story'); return false">코치 소개</a>
+      <details class="drawer-more">
+        <summary>더보기 <span class="drawer-more-mark" aria-hidden="true">＋</span></summary>
+        <a class="nav-a" href="#portfolio" data-page="portfolio" onclick="nav('portfolio'); return false">수강생 사례</a>
         <a class="nav-a" href="#coaching-videos" data-page="coaching-videos" onclick="nav('coaching-videos'); return false">코칭 영상</a>
-      </div>
-      <details class="nav-group sidebar-content">
-        <summary class="nav-category">콘텐츠</summary>
-        <a class="nav-a" data-page="blog" onclick="nav('blog')">블로그</a>
-        <a class="nav-a" data-page="youtube" onclick="nav('youtube')">유튜브</a>
-        <a class="nav-a" data-page="ebook" onclick="nav('ebook')">전자책</a>
+        <a class="nav-a" href="#blog" data-page="blog" onclick="nav('blog'); return false">블로그</a>
+        <a class="nav-a" href="#youtube" data-page="youtube" onclick="nav('youtube'); return false">유튜브</a>
+        <a class="nav-a" href="#ebook" data-page="ebook" onclick="nav('ebook'); return false">무료 전자책</a>
+        <a class="nav-a" href="#home" data-page="home" onclick="nav('home'); return false">1:1 컨설팅 소개</a>
       </details>
     </nav>
-
-    <div class="sidebar-footer">© 2026 유튜브 비즈니스 캔버스 / All Rights Reserved</div>
+    <div class="sidebar-footer">© 도와랩스</div>
   </aside>
 
   <!-- ── Sidebar Backdrop (모바일 사이드바 열렸을 때만) ── -->
