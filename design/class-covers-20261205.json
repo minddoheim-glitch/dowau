@@ -1,0 +1,17 @@
+{
+  "method": "built-in image_gen",
+  "assets": [
+    {
+      "file": "image/class-covers/challenge.png",
+      "prompt": "Edit this Korean cover into a matching CONTENT CHALLENGE cover. Preserve original portrait ratio, dark creator desk background, centered typography and bottom outlined button. Change the top white words to exactly '함께 실행하는'. Change the large colored two-line title to exactly '콘텐츠' and '챌린지' in vivid orange. Button text exactly '자세히 보기 →'. No price, schedule or other words."
+    },
+    {
+      "file": "image/class-covers/free-collection.png",
+      "prompt": "Edit this existing Korean class cover. Preserve portrait aspect ratio, dark creator desk background, lime green text color, top white text '바로 시청 가능한', and bottom button '바로가기 →'. Change the large central title to exactly three centered lines: '무료' then '강의' then '모음집'. Resize the three title lines to fit clearly with comfortable space above the button, retaining the bold font style. Do not add any other text or change the background."
+    },
+    {
+      "file": "image/class-covers/one-day-class.png",
+      "prompt": "Precisely edit this existing Korean cover by replacing only the large blue second line '컨설팅' with '클래스'. The blue title must read exactly '원데이' then '클래스'. Keep the original portrait ratio, background, camera and desk, top white text '유튜브 비즈니스', blue text material, centered layout and bottom outlined white button '바로가기 →' unchanged. Do not add anything else."
+    }
+  ]
+}

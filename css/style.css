@@ -5349,10 +5349,12 @@ nav { flex: 1; }
 @media(max-width:480px){.canvas-topbar-logo,.simple-top-navigation.show-directory .canvas-topbar-logo{width:130px;height:25px}.canvas-topbar .canvas-account-nav{gap:8px}.canvas-topbar,.simple-top-navigation.show-directory .canvas-topbar{gap:8px;padding:12px}.canvas-topbar .canvas-account-nav a{font-size:11px}.canvas-topbar .canvas-my-classroom{padding:7px 9px}}
 @media(prefers-reduced-motion:reduce){.simple-top-navigation #sidebar{transition:none}}
 
-#catalog .course-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#catalog .course-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+#catalog .course-thumbnail{aspect-ratio:4/5;background:#101212}#catalog .course-thumbnail img{object-fit:contain}
 .dowwalabs-business-footer{padding:30px max(24px,calc((100% - 1240px)/2));background:#f6f8f5;color:#667069;font-size:11px;line-height:1.8;border-top:1px solid #e4e9e1;word-break:keep-all}.dowwalabs-business-footer strong{font-size:14px;color:#25382c}.dowwalabs-business-footer p{margin:5px 0}.dowwalabs-business-footer a{color:inherit;text-decoration:underline}
-@media(max-width:768px){#catalog .course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
-@media(max-width:500px){#catalog .course-grid{grid-template-columns:1fr}}
+@media(max-width:1000px){#catalog .course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
+@media(max-width:500px){#catalog .course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}#catalog .course-title{font-size:16px}#catalog .course-product-note{font-size:12px}}
+@media(max-width:359px){#catalog .course-grid{grid-template-columns:1fr}}
 
 .free-class-enroll a.free-class-primary{display:block;box-sizing:border-box;text-align:center;text-decoration:none}
 
@@ -5413,3 +5415,7 @@ nav { flex: 1; }
 .canvas-purchase-summary{max-width:1160px;margin:32px auto;padding:28px;display:flex;justify-content:space-between;gap:28px;border:1px solid #dce6df;border-radius:16px;background:#fff;color:#111827}
 .canvas-purchase-summary h2{font-size:26px;margin:8px 0 10px;font-weight:800}.canvas-purchase-summary p,.canvas-purchase-summary span{font-size:14px;line-height:1.7;color:#56665c}.canvas-purchase-summary strong{font-size:28px;font-weight:800}.canvas-purchase-summary a{display:block;text-align:center;padding:14px 22px;border-radius:8px;background:#047857;color:#fff;font-weight:700;margin-top:14px}.canvas-purchase-summary a[aria-disabled=true]{background:#e5e7eb;color:#64748b;cursor:default}.canvas-purchase-summary .course-product-status{font-size:12px;margin-top:10px}
 @media(max-width:768px){.canvas-purchase-summary{margin:20px;flex-direction:column;padding:22px}.canvas-purchase-summary h2{font-size:23px}}
+
+/* Standalone introductions for offers whose details are still being prepared. */
+.class-offer-page{background:#fff;color:#17211c;font-family:'Dowa UI',Pretendard,sans-serif;min-height:70vh}.class-offer-wrap{max-width:1120px;margin:0 auto;padding:32px 28px 70px}.class-offer-back{display:inline-block;margin-bottom:30px;color:#60706a;font-size:14px;text-decoration:none}.class-offer-layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:64px;align-items:start}.class-offer-cover{display:block;width:100%;height:auto;border-radius:16px}.class-offer-copy{padding-top:14px}.class-offer-eyebrow{font-size:14px;color:#047857;margin:0 0 12px}.class-offer-copy h1{font-size:38px;line-height:1.4;font-weight:700;color:#111827;margin:0 0 20px}.class-offer-lead{font-size:18px;line-height:1.9;color:#52615a;margin:0 0 30px;word-break:keep-all}.class-offer-notice{background:#f5f8f6;border:1px solid #e1e9e4;border-radius:12px;padding:22px;margin-bottom:26px}.class-offer-notice h2{font-size:17px;font-weight:600;margin:0 0 10px}.class-offer-notice p{font-size:15px;color:#647168;line-height:1.85;margin:0}.class-offer-contact{display:block;background:#047857;color:white;padding:15px 20px;border-radius:8px;text-align:center;text-decoration:none;font-weight:600}.class-offer-return{display:block;text-align:center;margin-top:20px;color:#52615a;text-decoration:none;font-size:14px}.class-offer-contact:focus-visible,.class-offer-back:focus-visible,.class-offer-return:focus-visible{outline:3px solid #66b59b;outline-offset:4px}
+@media(max-width:768px){.class-offer-wrap{padding:24px 20px 50px}.class-offer-layout{grid-template-columns:1fr;gap:24px}.class-offer-cover{max-width:300px;margin:auto}.class-offer-copy{padding-top:0}.class-offer-copy h1{font-size:29px}.class-offer-lead{font-size:16px}}
