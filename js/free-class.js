@@ -1,12 +1,5 @@
-// Authentication entry is a fixed classroom route; no local mock login/session.
-window.FREE_CLASS_AUTH = window.FREE_CLASS_AUTH || { entryUrl: 'https://class.outlierlabs.kr/login?next=%2Fclassroom-welcome' };
+// The course CTA goes straight to the classroom login; only detail tabs are handled here.
 document.addEventListener('DOMContentLoaded', () => {
-  const dialog = document.getElementById('free-class-login-dialog');
-  document.querySelectorAll('[data-free-enroll]').forEach(button => button.addEventListener('click', () => {
-    document.getElementById('free-login-status').textContent = '';
-    dialog.showModal();
-  }));
-  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   const tabs = [...document.querySelectorAll('[data-free-tab]')];
   function selectTab(button, focus = false) {
     tabs.forEach(tab => {
@@ -28,16 +21,4 @@ document.addEventListener('DOMContentLoaded', () => {
       if (next !== undefined) { event.preventDefault(); selectTab(tabs[next], true); }
     });
   });
-  document.querySelectorAll('[data-free-provider]').forEach(button => button.addEventListener('click', () => {
-    const entry = window.FREE_CLASS_AUTH.entryUrl;
-    if (!entry) {
-      document.getElementById('free-login-status').textContent = '로그인 연결을 준비 중입니다. 아직 신청이 접수되지 않았습니다.';
-      return;
-    }
-    const target = new URL(entry, window.location.origin);
-    if (target.origin !== 'https://class.outlierlabs.kr' && target.hostname !== '127.0.0.1' && target.hostname !== 'class.localhost') return;
-    // The classroom login page handles provider selection and the existing account.
-    target.searchParams.delete('provider');
-    window.location.assign(target.href);
-  }));
 });

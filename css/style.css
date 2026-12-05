@@ -5368,3 +5368,5 @@ nav { flex: 1; }
 .dowwalabs-business-footer{padding:30px max(24px,calc((100% - 1240px)/2));background:#f6f8f5;color:#667069;font-size:11px;line-height:1.8;border-top:1px solid #e4e9e1;word-break:keep-all}.dowwalabs-business-footer strong{font-size:14px;color:#25382c}.dowwalabs-business-footer p{margin:5px 0}.dowwalabs-business-footer a{color:inherit;text-decoration:underline}
 @media(max-width:768px){#catalog .course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 @media(max-width:500px){#catalog .course-grid{grid-template-columns:1fr}}
+
+.free-class-enroll a.free-class-primary{display:block;box-sizing:border-box;text-align:center;text-decoration:none}

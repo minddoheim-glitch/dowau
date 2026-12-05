@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/start-free",
+      "destination": "https://class.outlierlabs.kr/login?next=%2Fclassroom-welcome",
+      "statusCode": 307
+    },
+    {
       "source": "/login",
       "destination": "https://class.outlierlabs.kr/login?next=%2Froadmap",
       "statusCode": 307
