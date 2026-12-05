@@ -29,7 +29,7 @@ function nav(pageId) {
     history.replaceState(null, '', targetHash || location.pathname + location.search);
   }
 
-  if (window.innerWidth <= 768) closeSidebar();
+  closeSidebar();
 }
 
 // 해시(#story 등)를 읽어 해당 페이지로 이동. 없거나 잘못된 값이면 home.
@@ -47,6 +47,9 @@ function toggleSidebar() {
   const backdrop = document.getElementById('sidebar-backdrop');
   if (!sidebar) return;
   const isOpen = sidebar.classList.toggle('open');
+  sidebar.inert = !isOpen;
+  document.querySelector('.canvas-directory-toggle')?.setAttribute('aria-expanded', String(isOpen));
+  if (isOpen) sidebar.querySelector('button, a[href]')?.focus();
   if (backdrop) backdrop.classList.toggle('open', isOpen);
   document.body.style.overflow = isOpen ? 'hidden' : '';
 }
@@ -54,7 +57,23 @@ function toggleSidebar() {
 function closeSidebar() {
   const sidebar = document.getElementById('sidebar');
   const backdrop = document.getElementById('sidebar-backdrop');
-  if (sidebar) sidebar.classList.remove('open');
+  const wasOpen = sidebar?.classList.contains('open');
+  if (sidebar) { sidebar.classList.remove('open'); sidebar.inert = true; }
+  const opener = document.querySelector('.canvas-directory-toggle');
+  opener?.setAttribute('aria-expanded', 'false');
+  if (wasOpen) opener?.focus();
   if (backdrop) backdrop.classList.remove('open');
   document.body.style.overflow = '';
 }
+
+// Escape closes the drawer; keyboard focus stays inside until it is closed.
+document.addEventListener('keydown', event => {
+  const sidebar = document.getElementById('sidebar');
+  if (!sidebar?.classList.contains('open')) return;
+  if (event.key === 'Escape') { closeSidebar(); return; }
+  if (event.key !== 'Tab') return;
+  const items = [...sidebar.querySelectorAll('button, a[href], a[data-page], summary')].filter(el => el.getClientRects().length);
+  const first = items[0], last = items[items.length - 1];
+  if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+  else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+});

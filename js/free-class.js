@@ -1,5 +1,5 @@
 // Authentication entry is a fixed classroom route; no local mock login/session.
-window.FREE_CLASS_AUTH = window.FREE_CLASS_AUTH || { entryUrl: '' };
+window.FREE_CLASS_AUTH = window.FREE_CLASS_AUTH || { entryUrl: 'https://class.outlierlabs.kr/login?next=%2Fclassroom-welcome' };
 document.addEventListener('DOMContentLoaded', () => {
   const dialog = document.getElementById('free-class-login-dialog');
   document.querySelectorAll('[data-free-enroll]').forEach(button => button.addEventListener('click', () => {
@@ -36,7 +36,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     const target = new URL(entry, window.location.origin);
     if (target.origin !== 'https://class.outlierlabs.kr' && target.hostname !== '127.0.0.1' && target.hostname !== 'class.localhost') return;
-    target.searchParams.set('provider', button.dataset.freeProvider);
+    // The classroom login page handles provider selection and the existing account.
+    target.searchParams.delete('provider');
     window.location.assign(target.href);
   }));
 });
