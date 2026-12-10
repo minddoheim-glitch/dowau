@@ -1,4 +1,5 @@
 function nav(pageId) {
+  if (pageId === 'challenge-class') { location.replace('/challenge'); return; }
   const directory = pageId !== 'home';
   document.body.classList.toggle('show-directory', directory);
   document.querySelectorAll('[data-top-page]').forEach(a => {

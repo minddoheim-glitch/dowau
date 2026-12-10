@@ -31,3 +31,4 @@ _opt_tmp/
 .local-review/
 status.json
 decisions.json
+.env*
