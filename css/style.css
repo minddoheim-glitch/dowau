@@ -5511,3 +5511,12 @@ nav { flex: 1; }
 #catalog .live-catalog-poster>span{color:#fff;font-weight:800}
 #catalog .live-catalog-poster strong{color:#fff;font-weight:900;line-height:1.25;text-shadow:0 3px 14px #000}
 #catalog .live-catalog-poster em{color:#b8ff29;font-style:normal}
+/* Free account consulting cover: match the bold type of adjacent program art. */
+#catalog [data-course="live"] .course-thumbnail a{text-decoration:none!important;color:#fff}
+#catalog .live-catalog-poster{container-type:inline-size;font-family:'Dowa UI',Pretendard,sans-serif;text-decoration:none;padding:11% 7%;font-synthesis:none}
+#catalog .live-catalog-poster>span:first-child{font-size:clamp(12px,5cqw,22px);line-height:1.3;letter-spacing:-.055em;font-weight:900}
+#catalog .live-catalog-poster strong{display:block;width:100%;font-size:inherit;line-height:1.05;letter-spacing:-.065em;margin:8% 0;text-decoration:none}
+#catalog .live-catalog-poster strong>span{display:block;font-size:clamp(19px,8.5cqw,38px);font-weight:900;line-height:1.3;margin-bottom:5%}
+#catalog .live-catalog-poster strong>em{display:block;color:#b8ff29;font-size:clamp(40px,24cqw,92px);font-weight:920;font-variation-settings:'wght' 920;line-height:1.04;letter-spacing:-.075em;-webkit-text-stroke:.35px currentColor;text-decoration:none}
+#catalog .live-catalog-poster>.live-cover-button{display:inline-block;font-size:clamp(12px,5cqw,22px);font-weight:800;line-height:1.3;border:2px solid #fff;border-radius:999px;padding:7px 17px;color:#fff;letter-spacing:-.04em}
+@media(max-width:500px){#catalog .live-catalog-poster{padding:7% 6%}#catalog .live-catalog-poster strong{margin:3% 0}#catalog .live-catalog-poster strong>span{margin-bottom:3%}#catalog .live-catalog-poster>.live-cover-button{padding:4px 10px;border-width:1.5px}}
