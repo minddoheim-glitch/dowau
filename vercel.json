@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/start-free-live",
+      "destination": "https://class.outlierlabs.kr/login?next=%2Ffree-live-classroom",
+      "statusCode": 307
+    },
+    {
       "source": "/signup",
       "destination": "https://class.outlierlabs.kr/login?mode=signup&next=%2Froadmap",
       "statusCode": 307
