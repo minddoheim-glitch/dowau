@@ -5493,3 +5493,21 @@ nav { flex: 1; }
 .unlimited-refund{background:#fbf7ee;border:1px solid #eadfca;padding:20px 24px;border-radius:12px;margin:28px 0}.unlimited-refund h3{margin:0 0 7px}.unlimited-refund p{margin:0}
 .unlimited-page .class-offer-contact{margin-top:24px}
 @media(max-width:760px){.unlimited-hero{grid-template-columns:1fr;gap:28px;padding:10px 0 44px}.unlimited-hero .class-offer-cover{max-width:330px;margin:0 auto}.unlimited-hero-copy h1{font-size:38px}.unlimited-detail>section{padding:48px 0}.unlimited-tabs{gap:16px}.unlimited-facts{grid-template-columns:1fr}}
+.unlimited-original{max-width:860px;margin:0 auto 100px;color:#222;text-align:center;word-break:keep-all}
+.unlimited-original .original-image{margin:0;padding:0;line-height:0}
+.unlimited-original .original-image img{display:block;width:100%;height:auto;margin:0 auto}
+.unlimited-original .original-text{padding:34px 20px 48px}
+.unlimited-original .original-text p{margin:0 0 14px;line-height:1.75;font-weight:400}
+.unlimited-original .original-text p:has(+ p.original-fs24){margin-bottom:22px}
+.unlimited-original .original-fs13{font-size:13px;color:#777}
+.unlimited-original .original-fs16{font-size:16px}
+.unlimited-original .original-fs19{font-size:19px}
+.unlimited-original .original-fs24{font-size:24px;color:#124c38}
+.unlimited-original .original-fs28{font-size:28px;color:#124c38}
+.unlimited-original a{color:#124c38;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.unlimited-original{margin-bottom:56px}.unlimited-original .original-text{padding:28px 10px 38px}.unlimited-original .original-fs19{font-size:16px}.unlimited-original .original-fs24{font-size:21px}.unlimited-original .original-fs28{font-size:25px}}
+/* Free-live cover follows the existing dark photo / vivid type card series. */
+#catalog .live-catalog-poster{background:linear-gradient(110deg,rgba(0,0,0,.88),rgba(0,0,0,.66)),url('../image/program-coaching.jpeg') center/cover;color:#fff;text-align:center;align-items:center}
+#catalog .live-catalog-poster>span{color:#fff;font-weight:800}
+#catalog .live-catalog-poster strong{color:#fff;font-weight:900;line-height:1.25;text-shadow:0 3px 14px #000}
+#catalog .live-catalog-poster em{color:#b8ff29;font-style:normal}
