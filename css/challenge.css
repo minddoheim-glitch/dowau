@@ -46,3 +46,5 @@ body{background:#faf7ef;color:var(--ink)}header{background:#ffffffed;color:#8d89
 
 /* User-approved self-discovery questions */
 .ch-penguin-story .branding-customer-questions small{display:block;margin-top:8px;font-size:.85em;line-height:1.7;color:#727272}.ch-penguin-story .branding-customer-questions li{align-items:flex-start}.ch-penguin-story .branding-customer-questions li>span{padding-top:3px}
+
+.ch-apply-band h2{color:#181818;font-size:clamp(26px,4vw,38px);line-height:1.5}.ch-application-help{color:#666;line-height:1.8;margin:14px 0 28px}.ch-kakao-followup{margin-top:28px;padding:30px 22px;background:#fff;border:1px solid #e4e4e4;border-radius:18px;text-align:center;color:#181818}.ch-kakao-followup h3{font-size:24px;line-height:1.5}.ch-kakao-followup p{line-height:1.8;color:#666;margin:16px 0}.ch-kakao-button{display:inline-block;background:#fee500;color:#191919;padding:17px 24px;border-radius:12px;font-weight:800;text-decoration:none}.ch-kakao-followup .ch-capacity-notice{margin:24px 0 0;color:#181818}
